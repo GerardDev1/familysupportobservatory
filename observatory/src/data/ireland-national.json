@@ -1,0 +1,86 @@
+{
+  "note": "Irish national statistics that are not directly comparable with the Eurostat series (different definitions or national-only indicators). Shown separately and never mixed into EU comparisons.",
+  "stats": [
+    {
+      "id": "cso_child_consistent_poverty",
+      "name": "Children in consistent poverty",
+      "value": 7.8, "unit": "%", "year": 2025, "previous": { "year": 2024, "value": 8.5 },
+      "description": "Children who are both at risk of poverty and experiencing enforced deprivation (2 or more of 11 basic items). Ireland-specific indicator; the national target was 2% by 2025.",
+      "source": { "organisation": "CSO", "dataset": "Survey on Income and Living Conditions (SILC) 2025 – Key findings", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/keyfindings" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "National definition; no EU equivalent. SILC 2025 income relates to calendar year 2024."
+    },
+    {
+      "id": "cso_oneparent_consistent_poverty",
+      "name": "People in one-parent households in consistent poverty",
+      "value": 13.4, "unit": "%", "year": 2025, "previous": { "year": 2024, "value": 11.0 },
+      "description": "Single-adult households with children under 18.",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025 – Poverty", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/poverty" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "2024 comparison value (11%) as reported in the One Family Budget 2026 addendum citing CSO SILC 2024. Small sample — year-to-year changes carry wide margins."
+    },
+    {
+      "id": "cso_child_deprivation",
+      "name": "Children experiencing enforced deprivation",
+      "value": 19.6, "unit": "%", "year": 2025,
+      "description": "Children in households unable to afford two or more of 11 basic items (e.g. adequate heating, a warm coat, a meal with meat or vegetarian equivalent every second day).",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025 – Poverty", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/poverty" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "Irish 11-item deprivation index differs from the EU 13-item material and social deprivation indicator."
+    },
+    {
+      "id": "cso_oneparent_deprivation",
+      "name": "People in one-parent households experiencing enforced deprivation",
+      "value": 48.7, "unit": "%", "year": 2025,
+      "description": "Single-adult households with children under 18.",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025 – Poverty", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/poverty" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "National definition."
+    },
+    {
+      "id": "cso_oneparent_arop_col",
+      "name": "One-parent households: at risk of poverty, with and without cost-of-living measures",
+      "value": 30.3, "unit": "%", "year": 2025, "counterfactual": 40.9,
+      "description": "At-risk-of-poverty rate for people in single-adult households with children: 30.3% including once-off cost-of-living measures; 40.9% if those measures are excluded from income.",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025 – Impact of cost-of-living measures on poverty and income", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/impactofcostoflivingmeasuresonpovertyandincome" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "Once-off measures (e.g. energy credits, double payments) are counted as income in SILC. Their withdrawal can raise measured poverty in later years."
+    },
+    {
+      "id": "cso_arop_threshold",
+      "name": "At-risk-of-poverty threshold (single adult, annual)",
+      "value": 19060, "unit": "€ per year", "year": 2025,
+      "description": "60% of median equivalised disposable income. Multiply by the household's equivalence scale (1 for the first adult, 0.66 per extra adult, 0.33 per child under 14) for other household types.",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025 – Poverty", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/poverty" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "Relates to 2024 incomes (SILC 2025)."
+    },
+    {
+      "id": "cso_median_income",
+      "name": "Median household disposable income",
+      "value": 61666, "unit": "€ per year", "year": 2025,
+      "description": "Up 4.7% on 2024 (2.4% after inflation).",
+      "source": { "organisation": "CSO", "dataset": "SILC 2025", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025" },
+      "accessed": "2026-12-01", "status": "verified",
+      "limitations": "Relates to 2024 incomes."
+    }
+  ],
+  "mesl": {
+    "title": "Share of a child's minimum essential costs met by core social welfare supports, 2026",
+    "description": "The Minimum Essential Standard of Living (MESL) is a research-based estimate of the cost of a socially acceptable minimum standard of living, built through consensus-based focus groups. This chart shows how far core child-related supports (Child Benefit, Child Support Payment, Back to School Clothing and Footwear Allowance where applicable, Christmas Bonus) cover the MESL cost of a child of each age, for households dependent on social welfare.",
+    "kind": "Research-based estimate — not an official government statistic",
+    "items": [
+      { "label": "Infant", "value": 117 },
+      { "label": "Pre-school", "value": 123 },
+      { "label": "Primary school", "value": 94.5 },
+      { "label": "Second level (12+)", "value": 72.2 }
+    ],
+    "unit": "% of MESL need met",
+    "year": 2026,
+    "source": { "organisation": "Vincentian MESL Research Centre at SVP", "dataset": "Minimum Essential Standard of Living 2026 report (Executive Summary, Chart A)", "url": "https://budgeting.ie/pdf/mesl-2026-report/attachment/mesl-2026-2/" },
+    "published": "2026-06-18",
+    "accessed": "2026-12-01",
+    "status": "verified",
+    "limitations": "Excludes housing and childcare costs. Infant and pre-school coverage above 100% does not mean these families are not poor — housing, childcare and adult needs are excluded from the child-cost figures."
+  }
+}

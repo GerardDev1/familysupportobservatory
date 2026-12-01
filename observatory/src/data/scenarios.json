@@ -1,0 +1,48 @@
+{
+  "status": "illustrative",
+  "assumptionsYear": 2026,
+  "method": "Weekly core social welfare entitlement is summed from verified 2026 maximum rates. Child Benefit is converted from monthly to weekly (× 12 ÷ 52). The result is compared with the CSO at-risk-of-poverty threshold (SILC 2025, €19,060 per year for a single adult) scaled by the CSO national equivalence scale: 1 for the first adult, 0.66 for each additional adult, 0.33 for each child under 14.",
+  "limitations": [
+    "Illustrative calculation only — not an official estimate and not a substitute for a full tax-benefit model.",
+    "Excludes Fuel Allowance, the Christmas Bonus, Back to School Clothing and Footwear Allowance, housing supports (HAP/rent supplement), medical card value and once-off cost-of-living payments. Including them would raise income.",
+    "Excludes housing and childcare costs, which can be the largest costs families face.",
+    "The poverty threshold relates to 2024 incomes (SILC 2025) while the payment rates are 2026 rates, so the comparison likely flatters the payments somewhat (incomes, and so the threshold, have risen since).",
+    "Assumes maximum personal rates (full means-test pass, full PRSI or residency conditions met)."
+  ],
+  "components": {
+    "opfp": { "label": "One-Parent Family Payment", "weekly": 254, "supportId": "opfp" },
+    "ja": { "label": "Jobseeker's Allowance (25+), personal rate", "weekly": 254, "supportId": null },
+    "ja_iqa": { "label": "Jobseeker's Allowance, qualified adult", "weekly": 168.6, "supportId": null },
+    "csp_u12": { "label": "Child Support Payment (under 12)", "weekly": 58, "supportId": "child-support-payment" },
+    "cb": { "label": "Child Benefit (€140/month, weekly equivalent)", "weekly": 32.31, "supportId": "child-benefit" }
+  },
+  "componentSources": [
+    { "name": "Citizens Information Board – Benefits and Taxes 2026", "url": "https://www.citizensinformationboard.ie/downloads/benefits_and_taxes/benefits_and_taxes_booklet_2026.pdf" },
+    { "name": "gov.ie – Budget 2026", "url": "https://www.gov.ie/en/department-of-social-protection/publications/budget-2026" },
+    { "name": "CSO – SILC 2025 Poverty (threshold)", "url": "https://www.cso.ie/en/releasesandpublications/ep/p-silc/surveyonincomeandlivingconditionssilc2025/poverty" }
+  ],
+  "povertyThresholdAnnual": 19060,
+  "scenarios": [
+    {
+      "id": "lp1-unemployed",
+      "title": "Lone parent, one child (aged 3), not in paid work",
+      "available": true,
+      "adults": 1,
+      "childrenUnder14": 1,
+      "lines": [ ["opfp", 1], ["csp_u12", 1], ["cb", 1] ]
+    },
+    {
+      "id": "couple2-unemployed",
+      "title": "Couple, two children (aged 4 and 9), neither in paid work",
+      "available": true,
+      "adults": 2,
+      "childrenUnder14": 2,
+      "lines": [ ["ja", 1], ["ja_iqa", 1], ["csp_u12", 2], ["cb", 2] ]
+    },
+    { "id": "lp2-parttime", "title": "Lone parent, two children, working part-time", "available": false, "needs": "Income tax, USC and PRSI on earnings; OPFP/JTP means test; Working Family Payment interaction." },
+    { "id": "lp2-fulltime", "title": "Lone parent, two children, working full-time", "available": false, "needs": "Tax and USC modelling; Working Family Payment; NCS income-assessed childcare subsidy." },
+    { "id": "couple2-oneearner", "title": "Couple, two children, one earner", "available": false, "needs": "Joint assessment tax modelling; Working Family Payment." },
+    { "id": "couple-baby-preschool", "title": "Family with a baby and a preschool-aged child, both parents working", "available": false, "needs": "Childcare costs and NCS/ECCE subsidies by hours used; tax modelling; leave payments in the year of birth." }
+  ],
+  "futureModelling": "Cross-country versions of these scenarios should use the OECD Tax-Benefit model (TaxBEN) for EU comparisons and the ESRI SWITCH model or the Vincentian MESL employment scenarios for detailed Irish analysis. Neither is reproduced here; this section is a clearly-labelled starting point."
+}

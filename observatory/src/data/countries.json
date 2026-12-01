@@ -1,0 +1,198 @@
+[
+ {
+  "code": "EU27_2020",
+  "name": "EU average (EU-27)",
+  "short": "EU",
+  "aggregate": true,
+  "featured": false
+ },
+ {
+  "code": "BE",
+  "name": "Belgium",
+  "short": "Belgium",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "BG",
+  "name": "Bulgaria",
+  "short": "Bulgaria",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "CZ",
+  "name": "Czechia",
+  "short": "Czechia",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "DK",
+  "name": "Denmark",
+  "short": "Denmark",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "DE",
+  "name": "Germany",
+  "short": "Germany",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "EE",
+  "name": "Estonia",
+  "short": "Estonia",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "IE",
+  "name": "Ireland",
+  "short": "Ireland",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "EL",
+  "name": "Greece",
+  "short": "Greece",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "ES",
+  "name": "Spain",
+  "short": "Spain",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "FR",
+  "name": "France",
+  "short": "France",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "HR",
+  "name": "Croatia",
+  "short": "Croatia",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "IT",
+  "name": "Italy",
+  "short": "Italy",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "CY",
+  "name": "Cyprus",
+  "short": "Cyprus",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "LV",
+  "name": "Latvia",
+  "short": "Latvia",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "LT",
+  "name": "Lithuania",
+  "short": "Lithuania",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "LU",
+  "name": "Luxembourg",
+  "short": "Luxembourg",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "HU",
+  "name": "Hungary",
+  "short": "Hungary",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "MT",
+  "name": "Malta",
+  "short": "Malta",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "NL",
+  "name": "Netherlands",
+  "short": "Netherlands",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "AT",
+  "name": "Austria",
+  "short": "Austria",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "PL",
+  "name": "Poland",
+  "short": "Poland",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "PT",
+  "name": "Portugal",
+  "short": "Portugal",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "RO",
+  "name": "Romania",
+  "short": "Romania",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "SI",
+  "name": "Slovenia",
+  "short": "Slovenia",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "SK",
+  "name": "Slovakia",
+  "short": "Slovakia",
+  "aggregate": false,
+  "featured": false
+ },
+ {
+  "code": "FI",
+  "name": "Finland",
+  "short": "Finland",
+  "aggregate": false,
+  "featured": true
+ },
+ {
+  "code": "SE",
+  "name": "Sweden",
+  "short": "Sweden",
+  "aggregate": false,
+  "featured": true
+ }
+]
